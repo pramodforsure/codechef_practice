@@ -40,3 +40,6 @@ for i in range(t):
         print("either")
     else:
         print("candy")
+
+
+#day 6 of uploading my progress consistently
