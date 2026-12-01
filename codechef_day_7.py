@@ -39,3 +39,7 @@ for i in range(t):
         print("yes")
     else:
         print("no")
+
+# day 7 of consistently uploading my progress
+# i did my practice but i forgot to push my code 
+
