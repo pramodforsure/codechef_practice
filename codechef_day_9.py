@@ -31,6 +31,3 @@ t = int(input())
 for _ in range(t):
     s = int(input())
     print(24000*s)
-
-
-# day 9 of consistently uploading my progress
